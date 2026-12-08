@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4730](https://img.shields.io/badge/unsolved--science-PR%20%234730-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4730)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization and gap-free Nevanlinna-theoretic resolution for `arXiv:2412.19338` (*Solutions for certain Fermat-type PDDEs concerning an open problem of Xu and Wang*, `FORM-21040`).
 
