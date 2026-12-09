@@ -1,0 +1,23 @@
+{
+  "title": "Refutation of Claimed Theorems and Gap-Free Resolution for Fermat-Type PDDEs (arXiv:2412.19338)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization and gap-free Nevanlinna-theoretic resolution for arXiv:2412.19338 (Solutions for certain Fermat-type PDDEs concerning an open problem of Xu and Wang, FORM-21040).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2412.19338",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
