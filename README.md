@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4730](https://img.shields.io/badge/unsolved--science-PR%20%234730-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4730)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990794.svg)](https://doi.org/10.5281/zenodo.24990794)
+[![Verify Lean 4](https://github.com/sntntHb/fermat-pdde-refutation-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/fermat-pdde-refutation-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization and gap-free Nevanlinna-theoretic resolution for `arXiv:2412.19338` (*Solutions for certain Fermat-type PDDEs concerning an open problem of Xu and Wang*, `FORM-21040`).
 
